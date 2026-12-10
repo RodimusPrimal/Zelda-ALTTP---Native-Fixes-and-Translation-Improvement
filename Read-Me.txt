@@ -1,0 +1,105 @@
+Native Fixes and Translation Improvement V1.2
+By Rodimus Primal
+--------------------------------------------
+
+This hack aims to improve upon the original localization for The Legend of Zelda - A Link to the Past. 
+Some phrases and mistranslations have been corrected, and items are now named according
+to the standard for all further Legend of Zelda games.
+It also uses a small collection of bug fixes (See Read-Me for details). 
+
+Patching Instructions:
+---------------------------------------------
+Use an Unheadered The Legend of Zelda - A Link To the Past (U) ROM with a patching program of your choice. 
+
+----------------------------------------------
+
+New in Version 1.2:
+-Chicken is now called "Cucco"
+-Added Title Skip in the bugfixes used
+-Added second optional patch for "Triforce of the Gods" Subtitle (use after first patch). 
+
+----------------------------------------------
+Translation improvements include:
+-Flute is now Ocarina. (Including the item menu)
+-Faerie is now Fairy.
+-Chicken is now Cucco.
+-Golden Land is now The Sacred Realm.
+-Pegasus Shoes are now the Pegasus Boots.
+-Old Man at the Sanctuary is now a priest. 
+-Link prays to open the Desert Palace. 
+-The Seven Wise Men are now The Seven Sages.
+-The maidens are sacrificed.
+-The Desert Palace Pendant is Wisdom.
+-The Tower of Hera Pendant is Power.
+
+And much more.
+
+Bugfixes used:
+
+Kholdstare Shell (by MathOnNapkins):
+The fade is supposed to occur when the shell is defeated and is meant to simulate melting.
+
+bunny glove_fix (by Conn)
+This fixes the glove palette when wearing in game resetting to skin color -
+it happens in native Zelda when:
+* opening the overworld map
+* opening the dungeon map (makes the glove palette to disappear from the moment you visit another room in the dungeon)
+* being electrocuted
+* using Ether
+* being hit by a rabbit beam
+
+mothula_l4 (by Conn)
+This patch fixes that the boss Mothula from being immune against the Golden Sword and the spin attack 
+from the Tempered Sword.
+
+death_counter (by Conn)
+This prevents counting as death when
+- pressing select -> Save & Quit
+- dying and choose "Don't Save and Continue"
+Dying and choosing "Save and Continue" as well as "Save and Quit" still count as death of course.
+
+shield_fix (by Conn)
+If a shield is stolen by a Pikit (that pumpkin monster with the long tongue e.g., in front of ice dungeon)
+and you use the ether, get the L2 shield back, your shield will have a blue palette.
+This patch restores the normal gold-red palette.
+
+cane of somaria fix (by Conn)
+Disables frequent use of Cane Somaria that causes bugs.
+
+flickering fix (by Conn)
+Fixes the flickering that appears sometimes in the start or select menu.
+
+whirl fix (by Conn)
+Fixes the music restart when using a whirlpool and you looked at the map before.
+
+chime teleport (by Conn)
+If you lift the teleport in Lake Hylia to access the ice dungeon you hear no chime. 
+The reason is that the cave in the bottom-left corner is bombed open.
+This patch lets you hear a chime every time you lift the stone (as you hear it for other teleports).
+
+cane fix (by Conn)
+When having a trap door switch in a dungeon room with exit, and you use the Cane of Somaria to keep the door open and
+leave the dungeon, the game breaks (e.g., skull wood dungeon, big key entrance).
+
+title screen fix (PowerPanda)
+There is a curious version difference in the US version of A Link to the Past. In the JP and EU versions, you can 
+press a button any time after the “Nintendo Presents” screen and go to the file select screen. In the US version, 
+you must watch the animation of the spinning Triforce and the sword each time you start the game. The “Title Skip” 
+patch removes this version difference.
+
+Triforce of the Gods Title (Retch) - https://www.romhacking.net/hacks/10589/
+Optional Patch. Changes the subtitle "A Link To the Past" to it's Japanese counterpart "Triforce of the Gods".
+Patch this after having patched with Native Fixes and Translation Improvement. 
+
+-------------------------------------------------------------
+
+Credit and Thanks:
+All of the advice and help from the folks on Romhacking.net,
+The makers of the bugfixes, 
+The Zelda3 Compendium for research with HEX,
+and Super Zed for text editing. 
+
+
+
+
+
